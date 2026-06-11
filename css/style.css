@@ -1,0 +1,352 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.header{
+    height: 100vh;
+    background-image: url(./../drew-coffman-1872.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: auto;
+}
+
+.content{
+    width: 50%;
+    text-align: center;
+    margin: auto;
+    margin-top: 100px;
+    padding: 20px;
+    color: white;
+}
+.content h1{
+    font-size: 50px;
+}
+.content h5{
+    font-size: 35px;
+}
+.content p{
+    font-size: 25px;
+}
+.content .btn1:hover{
+    color: white;
+}
+.content .btn2:hover{
+    color: burlywood;
+}
+.btn1{
+    padding: 10px 20px;
+    font-size: 20px;
+    border:1px solid white;
+    border-radius: 5px;
+    background-color: #8e7754;
+
+}
+
+
+.btn2{
+    padding: 10px 20px;
+    font-size: 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+.nav{
+    width: 80%;
+    margin: auto;
+
+}
+.nav img{
+
+    width: 200px;
+    margin-left: 50px;
+}
+
+.logo{
+
+    float: left;
+}
+
+.links{
+    float: right;
+
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.links a:hover{
+    color: burlywood
+}
+
+.links ul li{
+    float: left;
+    margin: 0px 20px;
+}
+
+.clr{
+    clear: both;
+}
+
+.sec2{
+
+    margin-left: 70px;
+    overflow: auto;
+}
+
+.alx img{
+    width:500px ;
+}
+
+.sec2 .right{
+
+    float:left;
+
+}
+
+.sec2 .left h1 {
+font-size: 32px;
+margin-left: 600px;
+}
+.sec2 .left p{
+    padding: 20px;
+    font-size: 20px;
+    margin-left: 580px;
+}
+
+.flu{
+    width: 30px;
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0,0,0.5);
+    border-radius: 50%;
+}
+.peo{
+    width: 30px;
+    margin-left: 80px;
+    border: 1px solid rgba(0, 0, 0,0.5);
+    border-radius: 50%;
+}
+.heart{
+    width: 30px;
+    margin-left: 80px;
+    border: 1px solid rgb(0, 0, 0,0.5);
+    border-radius: 50%;
+}
+.ch{
+    width: 30px;
+    margin-left: 80px;
+    border: 1px solid rgb(0, 0, 0,0.5);
+    border-radius: 50%;
+}
+
+.list-item .text-icon{
+padding: 20px;
+}
+
+.sec3{
+    background-color:#f8f8f8;
+}
+.sec3 .flo{
+    float: left;
+}
+.sec3 .right{
+    width: 500px;
+    margin:50px 70px  50px 80px ;
+}
+
+.sec3 .left{
+    width: 500px;
+    margin-right: 150px;
+}
+
+.sec3 .left .cheif{
+    width: 500px; 
+}
+
+.sec3 .right .title{
+    font-size: 30px
+    
+}
+.sec3 .main{
+    font-size: 20px;
+    padding: 15px;
+    color: rgba(0, 0, 0,0.5);
+}
+
+.sec4 .nav .title{
+text-align: center;
+}
+
+
+.sec4 .nav .main{
+    text-align: center;
+}
+
+.sec4 .middle .card1 .photo1{
+    width: 100%;
+}
+
+.sec4 .middle .card1 .title{
+    font-size: 25px;
+    text-align: center;
+    width: 340px;
+}
+
+.sec4 .middle .card1 .main{
+    width: 340px;
+    text-align: center;
+}
+
+
+.sec4 .middle .card2 .photo2{
+    width:100%;
+}
+
+.sec4 .middle .card2 .title{
+    font-size: 25px;
+    text-align: center;
+}
+
+.sec4 .middle .card2 .main{
+    text-align: center;
+}
+
+
+.sec4 .middle .card3 .photo3{
+    width: 100%;
+}
+
+.sec4 .middle .card3 .title{
+    font-size: 25px;
+    text-align: center;
+}
+
+.sec4 .middle .card3 .main{
+    width: 340px;
+    text-align: center;
+}
+
+.sec4 .middle .card1{
+    width: 27%;
+    margin:20PX;
+    margin-right:70px;
+}
+.sec4 .middle .card2{
+    width: 27%;
+    margin: 20px;
+    margin-right: 50px;
+    
+}
+.sec4 .middle .card3{
+    width: 27%;
+    margin: 20px;
+    margin-right: 50PX;
+}
+.sec4 .middle .so{
+    float: right;
+}
+
+
+.sec5{
+    background-color: #f8f8f8;
+}
+.sec5 .title{
+    padding:0px 20px 10px 30px;
+}
+.sec5 .main{
+    padding:0px 40px;
+}
+
+.sec5 .left{
+    width: 40%;
+    margin-left: 130px;
+}
+
+.sec5 .left .ul .map{
+    width: 25px;
+    border: 1px rgba(0, 0, 0,0.5);
+    border-radius: 50%;
+    background-color: #8e7754;
+}
+.sec5 .left .ul .phone{
+    width: 25px;
+    border:1px rgba(0, 0, 0,0.5) ;
+    border-radius: 50%;
+    background-color: #8e7754;
+}
+.sec5 .left .ul .head{
+    width: 25px;
+    border: 1px rgba(0, 0, 0,0.5);
+    border-radius: 50%;
+    background-color: #8e7754;
+}
+.sec5 .left .ul .email{
+    width: 25px;
+    border: 1px rgba(0, 0, 0,0.5);
+    border-radius: 50%;
+    background-color: #8e7754;
+}
+.sec5 .left .ul .text1{
+    font-size: 15px;
+}
+.sec5 .details{
+    padding:0px 40px;
+} 
+
+.sec5 .float{
+    float: left;
+}
+
+.sec6{
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    background-color:#403d38;
+}
+.side{
+    width: 20%;
+    float: left;
+    padding-left: 50px;
+}
+
+.side .title{
+    font-size: 20px;
+    color: white;
+}
+
+.side p{
+    color: #797979;
+}
+
+.side ul li{
+    margin: 20px 0px;
+    color: #797979;
+}
+
+.sec7{
+    margin: auto;
+    padding: 40px 0px;
+    text-align: center;
+    background-color:#353535;
+    overflow: hidden;
+}
+
+.sec7 ul img{
+    width: 40px;
+    border: 1px transparent #797979;
+    border-radius: 50%;
+    background-color: #484540;
+    margin: 5px;
+    float: left;
+}
+
+.sec7 .end{
+    margin-left: 525px;
+}
